@@ -9,7 +9,7 @@ Grade 8 student at Urumqi No. 126 Middle School. Passionate about programming an
 - Built entirely with the Python standard library (Python ≥ 3.8).
 - 20+ modules: platform wizard, OpenCore download, Kext search & deployment, SMBIOS configuration, EFI backup & restore, config validation, GPU properties, and more.
 - Cross-platform: works on Windows, macOS, and Linux directly in the browser.
-- Listed in the daliansky/Hackintosh long-term maintenance directory.
+- Listed in the [daliansky/Hackintosh](https://github.com/daliansky/Hackintosh) community tool directory.
 
 
 **FurUp-Again** — A static replica of a community aggregation platform, built with Vue 3 + ECharts.
