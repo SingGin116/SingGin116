@@ -1,16 +1,40 @@
-## Hi there 👋
+# SingGin116
 
-<!--
-**SingGin116/SingGin116** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Grade 8 student at Urumqi No. 126 Middle School. Passionate about programming and currently building practical tools with Python.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Hackintosh EFI Configurator** — A pure-Python Web tool for configuring Hackintosh EFI files with zero third-party dependencies.
+
+- Built entirely with the Python standard library (Python ≥ 3.8).
+- 20+ modules: platform wizard, OpenCore download, Kext search & deployment, SMBIOS configuration, EFI backup & restore, config validation, GPU properties, and more.
+- Cross-platform: works on Windows, macOS, and Linux directly in the browser.
+- Listed in the daliansky/Hackintosh long-term maintenance directory.
+
+*More open-source projects coming soon...*
+
+## Tech Stack
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" />
+</p>
+
+### Tools & Environment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows,apple&theme=dark" />
+</p>
+
+## About Me
+
+- 🎓 Grade 8 student at Urumqi No. 126 Middle School
+- 🐍 Main language: Python — especially interested in standard-library-only tools
+- 🍎 Enjoy tinkering with Hackintosh / OpenCore EFI configuration
+- 💡 Love building small utilities that solve real problems
+- 📍 Urumqi, China
+
+---
+
+*"Learning to code, coding to learn. Code it. Break it. Fix it. Repeat."*
