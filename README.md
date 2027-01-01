@@ -11,6 +11,13 @@ Grade 8 student at Urumqi No. 126 Middle School. Passionate about programming an
 - Cross-platform: works on Windows, macOS, and Linux directly in the browser.
 - Listed in the daliansky/Hackintosh long-term maintenance directory.
 
+
+**FurUp-Again** — A static replica of a community aggregation platform, built with Vue 3 + ECharts.
+
+- Adapted from [Bonny Lin](https://github.com/Bonny07)'s original FurUp project, rebuilt as a pure static site.
+- 38,000+ creator profile cards, covering 30 artists, 39 furmeets, and 40 fursuit studios.
+- Pure static deployment — no npm build step or backend service required; runs directly with `python3 -m http.server`.
+
 *More open-source projects coming soon...*
 
 ## Tech Stack
